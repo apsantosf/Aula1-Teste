@@ -1,0 +1,7 @@
+{
+  "name": "Aula1-Teste",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
